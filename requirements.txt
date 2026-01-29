@@ -1,0 +1,7 @@
+langchain_bytez
+langchain
+python-dotenv
+google-search-results
+Pillow
+requests
+streamlit>=1.30.0
